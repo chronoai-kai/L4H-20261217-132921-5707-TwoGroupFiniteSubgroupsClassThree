@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "允许单位元的阶是二的零次幂。",
+      "clause": "group",
+      "conclusion": "所讨论的都是二群，未错误扩大到任意素数群。",
+      "definitions": "IsPGroup 的参数为素数二，可逐元素刻画其阶。",
+      "dependencies": "Mathlib 的 IsPGroup.iff_orderOf 支持这一解释。",
+      "hypotheses": "没有给整个群添加有限性或局部有限性假设。",
+      "nonvacuity": "有限循环二群满足前件，存在实际可检验实例。",
+      "quantifiers": "量化任意群，二群要求每个元素分别有二幂阶。",
+      "scope_and_credit": "Lytkina 的问题与定理都限定在二群范围内。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若全群本身有限，顶子群也须满足同一约束。",
+      "clause": "finite",
+      "conclusion": "该假设不要求预先证明全群局部有限。",
+      "definitions": "Finite 作用于子群的底类型，准确刻画有限子群。",
+      "dependencies": "用子群的继承群结构来解释幂零性及其类数。",
+      "hypotheses": "每个有限子群同时幂零且类数不超过三。",
+      "nonvacuity": "单位子群始终有限，量化对象不会全为空。",
+      "quantifiers": "遍历给定群所有子群，并对每个有限者要求两条结论。",
+      "scope_and_credit": "第一句询问上界为三的蕴涵是否成立。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "平凡子群的上中心列在零步已到达顶。",
+      "clause": "nilpotence",
+      "conclusion": "可以在此谓词下解释幂零类至多为三的断言。",
+      "definitions": "上中心列在有限步达到全群即为群幂零。",
+      "dependencies": "Mathlib 给非幂零群的类数有默认值，必须保留幂零条件。",
+      "hypotheses": "幂零谓词与数值类界同时要求，未丢失前者。",
+      "nonvacuity": "例如阶为二的循环群在第一步达到全群。",
+      "quantifiers": "对同一个受有限性约束的子群逐一施加幂零性。",
+      "scope_and_credit": "原文有限子群的幂零限定在两种界下共用。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "阿贝尔群的类不超过一，也包括在此界之内。",
+      "clause": "class",
+      "conclusion": "小于或等于三保留了刚好达到上界的情形。",
+      "definitions": "nilpotencyClass 取上中心列达到顶所需的最小步数。",
+      "dependencies": "依赖 Mathlib 中幂零类及上中心列的定义。",
+      "hypotheses": "已显式要求幂零，因而类数限制与上中心列表述一致。",
+      "nonvacuity": "允许低于界的实例，原题没有要求存在恰好达到该类的子群。",
+      "quantifiers": "每一个有限子群均用同一自然数三作为上界。",
+      "scope_and_credit": "原文第一句给出三类上界，定理一的二类要求更强。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "即使全群无限，结论仍须在有限步达到顶。",
+      "clause": "whole",
+      "conclusion": "没有额外要求全群的幂零类也小于等于三。",
+      "definitions": "Group.IsNilpotent G 恰是全群存在有限幂零类。",
+      "dependencies": "全群与子群上中心列分别取在各自群结构内。",
+      "hypotheses": "全群的幂零性放在两个假设之后作为结论。",
+      "nonvacuity": "未预设全群幂零，有限子群条件不能直接替代结论。",
+      "quantifiers": "对每个满足二群和有限子群条件的群判定幂零性。",
+      "scope_and_credit": "Lytkina 论文第三十五页第二问及原书首句提出这一问题。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0dd6c66711eee1dad15301a9869a4b306e7d70c99329a801983a1011805b0e52",
+  "repository": "lean4human/L4H-20261217-132921-5707-TwoGroupFiniteSubgroupsClassThree",
+  "reviewer_operation": "site-review-6zSzmiryZe0dGGFvUDqTMhVSZD2ZAa0aNEbwRuu4Eq8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第一句询问上界为三的蕴涵是否成立。逐项比对二群的元素阶限制、任意有限子群的幂零性和类上界、全群无预设类数的幂零性。原记录只有这两句和署名，两种类上界分别核对。",
+  "source_digest": "8f83b35b25248b41983c514a4a8b13429e96f3dbe3846f098ed7f96cd8431561",
+  "target_id": "proposition"
+}

@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "2-group",
+      "id": "group",
+      "lean_fragment": "IsPGroup 2 G",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "all its finite subgroups are nilpotent of class at most 3",
+      "id": "finite",
+      "lean_fragment": "∀ H : Subgroup G, Finite H →\n      Group.IsNilpotent H ∧ Group.nilpotencyClass H ≤ 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "nilpotent of class",
+      "id": "nilpotence",
+      "lean_fragment": "Group.IsNilpotent H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at most 3",
+      "id": "class",
+      "lean_fragment": "Group.nilpotencyClass H ≤ 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2-group nilpotent",
+      "id": "whole",
+      "lean_fragment": "Group.IsNilpotent G",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-bcf78beeb0ca391b6fb3d079d2c646b8a1dcd5b6",
+  "reading": {
+    "en": {
+      "contribution": "This asks whether a uniform bound of three on the nilpotency classes of finite subgroups forces the upper central series of the whole group to terminate.",
+      "credit": "D. V. Lytkina posed this question on page 35 of her 2011 paper and in Problem 18.61 of the Kourovka Notebook. Her Theorem 1 treats the bound two.",
+      "motivation": "Can finite subgroups control the whole group without assuming that every finite set lies in a finite subgroup?",
+      "statement": "If every finite subgroup of a $2$-group is nilpotent of class at most $3$, must the whole group be nilpotent?",
+      "title": "Does a class-three bound on finite subgroups force a 2-group to be nilpotent?"
+    },
+    "zh": {
+      "contribution": "这一问要判明，将所有有限子群的幂零类统一限制在三以内，能否保证全群的上中心列在有限步内达到全群。",
+      "credit": "D. V. Lytkina 在 2011 年论文第 35 页的第 2 问及《考罗夫卡笔记》第 18.61 题中提出这个问题。该文定理 1 处理的是上限为二的情形。",
+      "motivation": "不预设每个有限集合都包含在某个有限子群中，有限子群的性质还能决定全群是否幂零吗？",
+      "statement": "若一个二群的每个有限子群都幂零且幂零类至多为三，这个二群是否幂零？",
+      "title": "有限子群的幂零类至多为三，二群本身是否幂零？"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-132921-5707-TwoGroupFiniteSubgroupsClassThree",
+  "review_scope": {
+    "boundary_cases": "The trivial subgroup and the group itself when finite are included. There is no assumed bound on element orders, and the ambient group need not be locally finite or finitely generated.",
+    "correspondence": {
+      "conclusion": "If every finite subgroup of a $2$-group is nilpotent of class at most $3$, must the whole group be nilpotent?",
+      "correspondence": "The premise quantifies over every finite subgroup and requires both nilpotence and a class at most three. Requiring nilpotence explicitly avoids the default numerical class for nonnilpotent groups. The conclusion is Group.IsNilpotent G.",
+      "definitions": "A 2-group has element orders that are powers of two. A nilpotent group's class is the least step at which its upper central series reaches the whole group.",
+      "hypotheses": "The order of every element of $G$ is a power of two. For every finite subgroup $H$ of $G$, the upper central series of $H$ reaches $H$ by step $3$.",
+      "reviewer": "site-review-6zSzmiryZe0dGGFvUDqTMhVSZD2ZAa0aNEbwRuu4Eq8",
+      "scope": "The bound three is imposed on finite subgroups only. The conclusion asks for nilpotence of the group with no specified bound.",
+      "source_statement": "Is a 2-group nilpotent if all its finite subgroups are nilpotent of class at most 3?"
+    },
+    "dependencies": "Mathlib IsPGroup, Group.IsNilpotent, Group.nilpotencyClass, Subgroup and Finite.",
+    "domains": "All groups, including infinite groups, and all finite subgroups with their induced group structures.",
+    "nonvacuity": "An infinite direct sum of groups of order two satisfies the assumptions. The dihedral group of order eight is a nonabelian example.",
+    "preparer": "site-publication-bcf78beeb0ca391b6fb3d079d2c646b8a1dcd5b6",
+    "reviewer": "site-review-6zSzmiryZe0dGGFvUDqTMhVSZD2ZAa0aNEbwRuu4Eq8",
+    "source_sha256": "8f83b35b25248b41983c514a4a8b13429e96f3dbe3846f098ed7f96cd8431561",
+    "target_digest": "036783a07c3bd50cf039b85291ccd7da1b584234716eca87bc4c1acd008860e5"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "D. V. Lytkina"
+    ],
+    "locator": "ConjectureBench, kourovka-main-18-061, statement.text, first sentence",
+    "path": "README.md",
+    "prior_credit": "D. V. Lytkina posed this question on page 35 of her 2011 paper and in Problem 18.61 of the Kourovka Notebook. Her Theorem 1 treats the bound two.",
+    "revision": "bcf78beeb0ca391b6fb3d079d2c646b8a1dcd5b6",
+    "sha256": "8f83b35b25248b41983c514a4a8b13429e96f3dbe3846f098ed7f96cd8431561"
+  },
+  "source_digest": "8f83b35b25248b41983c514a4a8b13429e96f3dbe3846f098ed7f96cd8431561",
+  "sources": {
+    "README.md": {
+      "sha256": "8f83b35b25248b41983c514a4a8b13429e96f3dbe3846f098ed7f96cd8431561"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.PGroup\nimport Mathlib.GroupTheory.Nilpotent\n\ndef wishpool_target_prop : Prop :=\n  ∀ (G : Type*) [Group G], IsPGroup 2 G →\n    (∀ H : Subgroup G, Finite H →\n      Group.IsNilpotent H ∧ Group.nilpotencyClass H ≤ 3) →\n    Group.IsNilpotent G",
+    "state": "preparing",
+    "target_digest": "036783a07c3bd50cf039b85291ccd7da1b584234716eca87bc4c1acd008860e5"
+  },
+  "target_id": "proposition"
+}
