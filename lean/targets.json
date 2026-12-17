@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-132921-5707-TwoGroupFiniteSubgroupsClassThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "036783a07c3bd50cf039b85291ccd7da1b584234716eca87bc4c1acd008860e5",
+      "source": {
+        "revision": "bcf78beeb0ca391b6fb3d079d2c646b8a1dcd5b6",
+        "path": "README.md",
+        "sha256": "8f83b35b25248b41983c514a4a8b13429e96f3dbe3846f098ed7f96cd8431561",
+        "authors": [
+          "D. V. Lytkina"
+        ],
+        "locator": "ConjectureBench, kourovka-main-18-061, statement.text, first sentence",
+        "prior_credit": "D. V. Lytkina posed this question on page 35 of her 2011 paper and in Problem 18.61 of the Kourovka Notebook. Her Theorem 1 treats the bound two."
+      },
+      "reading": {
+        "en": {
+          "statement": "If every finite subgroup of a $2$-group is nilpotent of class at most $3$, must the whole group be nilpotent?",
+          "title": "Does a class-three bound on finite subgroups force a 2-group to be nilpotent?",
+          "value": "This asks whether a uniform bound of three on the nilpotency classes of finite subgroups forces the upper central series of the whole group to terminate."
+        },
+        "zh": {
+          "statement": "若一个二群的每个有限子群都幂零且幂零类至多为三，这个二群是否幂零？",
+          "title": "有限子群的幂零类至多为三，二群本身是否幂零？",
+          "value": "这一问要判明，将所有有限子群的幂零类统一限制在三以内，能否保证全群的上中心列在有限步内达到全群。"
+        }
+      }
+    }
+  }
 }
