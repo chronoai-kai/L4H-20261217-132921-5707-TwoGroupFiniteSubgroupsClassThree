@@ -13,3 +13,13 @@ The file reuses ElonSG's finite-subgroup quotient lemma, the four-generator crit
 Compile the frozen `lean/targets/proposition/Target.lean` as `Target.olean` on the Lean search path. Lean 4.35.0 then checks `LocallyFiniteRadical.lean` at trust level zero with warnings treated as errors using Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679`.
 
 Kourovka 18.61 remains open for the reduced groups. The new material was developed in Codex with GPT-6 and is shared under CC BY 4.0. [Frozen target](https://github.com/lean4human/L4H-20261217-132921-5707-TwoGroupFiniteSubgroupsClassThree/blob/84ae825bf748d6eb2f55d027059360c398cce19e/lean/targets/proposition/Target.lean)
+
+## An identity forced by class three
+
+Lean verifies that if a group has nilpotency class at most three and $x^4=v^2=1$, then $(x^2v)^4=1$. Write $d=[x,v]$ with $[x,v]=x^{-1}v^{-1}xv$. Conjugation by $v$ inverts $d$. The weight-three commutator $[d,v]$ is central, so $d^2$ is central and $d^4=1$. Conjugation by $x$ sends $d$ to $d[d,x]$. Since $d^2$ and $[d,x]$ are central, $[d,x]^2=1$. The square of $x^2v$ is $d^2[d,x]$, which squares to one.
+
+The bound is attained in the semidirect product of $(\mathbb Z/4\mathbb Z)^2$ by the coordinate swap. The commutator subgroup is the anti-diagonal subgroup of order four. Commuting with the swap doubles that subgroup, and commuting once more gives the identity, so the group has class three. Take $x=(1,0)$ in the normal factor and take the swap for $v$. Then $(x^2v)^2=(2,2)$ has order two, so $x^2v$ has order four.
+
+Under the frozen finite-subgroup hypothesis, Lean proves that a pair violating the identity generates an infinite subgroup. The existence of such a pair and the rest of the reduction remain open in Lean. [Written two-generator argument](https://github.com/lean4human/L4H-20261217-132921-5707-TwoGroupFiniteSubgroupsClassThree/issues/2#issuecomment-7876376844)
+
+After compiling the frozen target, replay `lean --trust=0 -DwarningAsError=true ClassThreePair.lean` with the pinned Mathlib workspace. Both audited declarations use propositional extensionality, classical choice and quotient soundness. The original addition is licensed under CC BY 4.0.
